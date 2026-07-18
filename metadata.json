@@ -1,0 +1,6 @@
+{
+  "name": "TrueLens",
+  "description": "Mobile-responsive web application designed to detect and differentiate between AI-generated videos and authentic real-world media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
